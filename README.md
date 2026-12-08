@@ -7,7 +7,7 @@ Inside Airbnb (insideairbnb.com), one city: listings, calendar, reviews.
 
 ## Status
 - [x] Project setup
-- [ ] Database load
+- [x] Database load
 - [ ] SQL analysis
 - [ ] Cleaning and EDA
 - [ ] Price model (XGBoost + SHAP)
