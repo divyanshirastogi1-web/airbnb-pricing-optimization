@@ -1,2 +1,4 @@
 Baseline median: MAE=113.3 RMSE=170.5 R2=0.177
 XGBoost no_sentiment: MAE=78.7 RMSE=117.3 R2=0.611
+Baseline median: MAE=113.3 RMSE=170.5 R2=0.177
+XGBoost with_sentiment: MAE=78.3 RMSE=116.7 R2=0.614
