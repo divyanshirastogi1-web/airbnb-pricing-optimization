@@ -9,3 +9,4 @@ shap
 vaderSentiment
 jupyter
 openpyxl
+streamlit
