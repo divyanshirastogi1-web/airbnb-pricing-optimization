@@ -1,0 +1,5 @@
+room_type,listings,MAE,median_pct_error
+Entire home/apt,853,87.9,18.0
+Hotel room,8,86.7,18.3
+Private room,333,46.5,17.6
+Shared room,2,21.9,48.5
