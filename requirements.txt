@@ -10,3 +10,5 @@ vaderSentiment
 jupyter
 openpyxl
 streamlit
+pytest
+pytest
