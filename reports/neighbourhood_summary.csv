@@ -1,0 +1,23 @@
+neighbourhood_cleansed,listings,median_price,avg_occupancy,avg_est_revenue,avg_rating
+De Baarsjes - Oud-West,960,317.82,0.56,73310.61,4.85
+De Pijp - Rivierenbuurt,640,332.25,0.53,69244.84,4.86
+Westerpark,373,287.5,0.58,68121.9,4.86
+Zuid,417,315.0,0.49,67177.66,4.85
+Watergraafsmeer,160,247.33,0.52,66041.16,4.85
+Bos en Lommer,255,260.0,0.61,64370.09,4.85
+Oud-Noord,260,256.86,0.59,62618.8,4.82
+IJburg - Zeeburgereiland,102,268.2,0.56,61798.69,4.87
+Centrum-West,836,286.0,0.48,60042.83,4.8
+Noord-Oost,114,273.62,0.61,59518.74,4.86
+Noord-West,173,261.0,0.63,59257.39,4.88
+Oud-Oost,351,268.5,0.54,59161.32,4.84
+Centrum-Oost,662,271.0,0.47,57908.63,4.77
+Oostelijk Havengebied - Indische Buurt,216,252.25,0.56,55181.64,4.85
+Slotervaart,102,243.83,0.55,52135.82,4.86
+Geuzenveld - Slotermeer,96,225.0,0.49,51028.93,4.77
+Buitenveldert - Zuidas,79,237.2,0.42,44709.49,4.75
+Gaasperdam - Driemond,34,131.5,0.59,42446.61,4.74
+De Aker - Nieuw Sloten,41,185.0,0.48,40649.24,4.88
+Bijlmer-Oost,24,135.25,0.62,40202.38,4.78
+Osdorp,41,161.67,0.48,34961.34,4.87
+Bijlmer-Centrum,42,134.0,0.36,20969.28,4.65
