@@ -1,0 +1,21 @@
+listing_id,name,neighbourhood_cleansed,room_type,price,predicted_price,gap_pct,occupancy_est
+20433445,"Designed Penthouse, Amsterdam city center",De Baarsjes - Oud-West,Entire home/apt,719.0,303.5,136.9,0.5
+29874862,"Sailingship Waterwolf, unique group accomodation",Oud-Noord,Private room,1157.0,493.1,134.7,0.5
+732517478644304973,Staysome Amsterdam Hemonyst. | Queen Room +Balcony,De Pijp - Rivierenbuurt,Private room,324.0,145.8,122.2,0.0
+1626170421539091367,Appartement mignon à 10 minutes du centre.,Bos en Lommer,Entire home/apt,575.0,266.4,115.9,0.5
+1237572610668848342,Generator - Superior Suite,Oud-Oost,Private room,735.8,352.6,108.7,0.1
+1465184396139189030,Moderne Woning In De Pijp,De Pijp - Rivierenbuurt,Entire home/apt,1019.8,515.7,97.8,0.6
+675085874143220577,Mooi huis nabij het Oosterpark,Oud-Oost,Entire home/apt,925.5,469.0,97.3,0.0
+53401296,HIGHLY LUXURIOUS & FANCY 7-star apartment in City,Centrum-Oost,Entire home/apt,916.5,474.9,93.0,0.1
+1456622120356587288,Elegant Central Loft,De Baarsjes - Oud-West,Entire home/apt,856.0,443.9,92.8,0.5
+1542762004931331161,Beautifully renovated apartment facing the park,De Baarsjes - Oud-West,Entire home/apt,724.5,380.5,90.4,0.0
+1713147,spacious & beautiful FAMILY house,De Pijp - Rivierenbuurt,Entire home/apt,760.1,401.7,89.2,0.9
+15926617,Amstel Houseboat | Swim & City in 10 Min,Watergraafsmeer,Entire home/apt,830.0,448.9,84.9,1.0
+45464344,"Private Double Room, Euphemia Hotel , city centre",Centrum-Oost,Private room,135.0,73.4,83.9,0.8
+720834034478349098,"Boutique-style loft, 160m2, in Amsterdam West",De Baarsjes - Oud-West,Entire home/apt,741.0,403.2,83.8,0.3
+9903960,Classy Room 17th Century Canal House,Centrum-West,Entire home/apt,379.0,207.2,82.9,0.3
+24117588,Spacious design home with spa in canal house,Oostelijk Havengebied - Indische Buurt,Private room,356.5,195.8,82.1,0.3
+1797364,Modern and exclusive room with free PP and bikes,Slotervaart,Private room,193.5,106.7,81.3,0.2
+1325166309003731020,Havenlodge Amsterdam 1,Buitenveldert - Zuidas,Entire home/apt,533.0,294.1,81.2,0.1
+1236767972591024573,Small Double Room,De Pijp - Rivierenbuurt,Private room,186.0,102.9,80.8,0.2
+13854126,Lovely apartment  Amsterdam/Westerpark,Westerpark,Entire home/apt,371.0,205.7,80.4,0.2
